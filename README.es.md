@@ -1,66 +1,89 @@
 # Angel W. Miller
 
-**Análisis de Datos · Business Intelligence · Ingeniería de Datos**  
+**Ingeniería de Datos · Analytics Engineering · Business Intelligence**  
 Ciudad de Panamá, Panamá · [Read in English](README.md)
 
-Desarrollo soluciones de datos que integran ingesta, validación, modelado, automatización y reportes. Mis proyectos terminados abarcan analítica operativa, procesamiento de datos en la nube y business intelligence con Python, SQL, PostgreSQL, AWS, Power BI y Excel.
+Cuento con formación en Ingeniería en Sistemas y Computación y me enfoco en desarrollar soluciones de datos confiables, desde la adquisición e ingesta de fuentes hasta la validación, el modelado en almacenes de datos, la automatización y los reportes analíticos.
 
-## Proyectos destacados
+Mi portafolio combina pipelines de datos de extremo a extremo, analítica en la nube, business intelligence y herramientas de ingeniería reutilizables. Priorizo la reproducibilidad, las reglas explícitas de calidad de datos, las decisiones documentadas y la evidencia de implementación.
 
-Estos proyectos cuentan con entregables implementados. Sus repositorios contienen los detalles técnicos y la evidencia de validación.
+## Ingeniería de Datos y Analytics Engineering
 
-### ProcureFlow — Gestión de Compras e Inventario
+### [Urban Mobility Analytics Pipeline](https://github.com/angel-wm/urban-mobility-analytics)
 
-Sistema en **Excel 365 de escritorio para Windows** para monitorear inventario, decidir reabastecimientos, analizar proveedores, controlar la calidad y generar reportes gerenciales.
-
-- Construí la ingesta con Power Query y reglas de negocio auditables en Excel, incluido un **modelo de reabastecimiento de 1.800 filas Producto × Sitio**.
-- Implementé actualización orquestada con VBA, un informe operativo de reabastecimiento y un dashboard gerencial.
-- Documenté la aceptación final con **32/32 criterios aprobados** y **35 controles de calidad aprobados**.
-
-**Tecnologías:** Excel · Power Query · Fórmulas avanzadas · Tablas dinámicas · VBA  
-[Explorar ProcureFlow y las vistas del dashboard](https://github.com/angel-wm/ProcureFlow)
-
-### Urban Mobility Analytics Pipeline
-
-Pipeline integral con **datos de taxis de Nueva York**, desde la ingesta de archivos Parquet hasta el modelado en PostgreSQL y los reportes en Power BI.
+Pipeline integral de datos de taxis de Nueva York, desde la ingesta de archivos Parquet hasta el modelado en PostgreSQL y los reportes en Power BI.
 
 - Procesé **3.475.226 registros de origen de enero de 2025** mediante ingesta reproducible e idempotente y reglas explícitas de calidad.
-- Construí capas SQL de staging, marts analíticos, un esquema estrella a nivel de viaje y optimizaciones de consultas.
-- Incorporé **33 pruebas unitarias, 9 pruebas de integración con PostgreSQL**, CI con GitHub Actions y un reporte de tres páginas en Power BI.
+- Construí capas SQL de staging, marts analíticos, un esquema estrella a nivel de viaje y optimizaciones de consultas medidas.
+- Incorporé 33 pruebas unitarias, 9 pruebas de integración con PostgreSQL, CI con GitHub Actions y un reporte de tres páginas en Power BI.
 
-**Tecnologías:** Python · PostgreSQL · SQL · Docker · pytest · GitHub Actions · Power BI  
-[Explorar el pipeline de Urban Mobility](https://github.com/angel-wm/urban-mobility-analytics)
+**Tecnologías:** Python · PostgreSQL · SQL · Docker · pytest · GitHub Actions · Power BI
 
-### Security Log Lake & Traffic Insights
+### [GridPulse — Demanda Eléctrica y Precisión de Pronósticos](https://github.com/angel-wm/gridpulse-energy-analytics)
 
-Proyecto colaborativo serverless de AWS desarrollado **entre dos ingenieros** para analizar **450.000 eventos sintéticos de firewall, VPN y VPC Flow**.
+Proyecto de analytics engineering en la nube con datos eléctricos EIA-930 de la autoridad de balance ERCO en Texas (2023–2025).
 
-- Construimos el procesamiento con AWS Lambda activado desde S3, validación de esquemas por fuente y enriquecimiento de metadatos.
-- Utilizamos Amazon Athena para **nueve consultas de analítica de seguridad** y Power BI para un reporte de tres páginas.
+- Preparé y validé **26.304 registros horarios** para BigQuery Sandbox, con staging, modelos de hechos horarios y pruebas de calidad en dbt.
+- Documenté una carga histórica reproducible, mediciones de rendimiento de consultas y procedimientos de recuperación.
+- Entregué dos diseños de reportes en Power BI para analizar patrones de demanda y precisión de pronósticos del día siguiente, con verificaciones de CI sin conexión a la nube.
 
-**Tecnologías:** Python · AWS S3 · Lambda · Athena · SQL · Power BI  
-[Explorar Security Log Lake](https://github.com/angel-wm/security-log-lake-aws)
+**Tecnologías:** Python · SQL · Google BigQuery · dbt Core · GitHub Actions · Power BI
 
-### UK Online Retail Sales Analysis
+### [Security Log Lake & Traffic Insights on AWS](https://github.com/angel-wm/security-log-lake-aws)
 
-Reporte de dos páginas en Power BI y modelo semántico para analizar ventas minoristas, cobertura de clientes y reversiones de transacciones.
+Pipeline serverless colaborativo desarrollado entre dos ingenieros para procesar **450.000 eventos sintéticos de firewall, VPN y VPC Flow**.
 
-- Preparé datos transaccionales con Power Query y creé medidas DAX documentadas.
-- Desarrollé vistas de ventas, productos y clientes con verificaciones reproducibles. Las transacciones negativas son **reversiones registradas**, no necesariamente devoluciones físicas.
+- Implementamos normalización con Lambda activada desde S3, validación de esquemas por fuente y enriquecimiento de metadatos.
+- Utilizamos Athena para nueve consultas de analítica de seguridad y Power BI para tres páginas de reportes.
 
-**Tecnologías:** Power BI · Power Query · DAX · Modelado de datos  
-[Explorar el análisis de ventas retail](https://github.com/angel-wm/online-retail-sales-analysis)
+**Tecnologías:** Python · AWS S3 · Lambda · Athena · IAM · CloudWatch · SQL · Power BI
+
+### [PricePulse — Inteligencia de Precios Minoristas](https://github.com/angel-wm/pricepulse-retail-intelligence)
+
+Pipeline de adquisición y análisis histórico de precios a partir de archivos oficiales de supermercados croatas.
+
+- Implementé adquisición acotada con Scrapy, procesamiento específico por fuente, ingesta histórica en PostgreSQL y controles de calidad y recuperación.
+- Publiqué un portafolio en Tableau con **165.322 precios listados** de tres tiendas en dos fechas y 13.700 códigos de barras compartidos consultables en la fecha más reciente.
+- Portafolio público entregado; la verificación de la recolección automática regular y la revisión operativa siguen abiertas.
+
+**Tecnologías:** Python · Scrapy · PostgreSQL · SQL · GitHub Actions · Tableau
+
+## Business Intelligence y Automatización
+
+### [ProcureFlow — Gestión de Compras e Inventario](https://github.com/angel-wm/ProcureFlow)
+
+Sistema en Excel 365 para inventario, reabastecimiento, desempeño de proveedores, control de calidad y reportes gerenciales.
+
+- Construí ingesta con Power Query, reglas de negocio auditables, un **modelo de reabastecimiento de 1.800 filas Producto × Sitio** y actualización orquestada con VBA.
+- Documenté la aceptación de 32/32 criterios y 35 controles de calidad aprobados.
+
+**Tecnologías:** Excel · Power Query · VBA · Fórmulas avanzadas · Tablas dinámicas
+
+### [AdventureWorks — Excel Business Intelligence](https://github.com/angel-wm/AdventureWorks-Excel-Business-Intelligence)
+
+Portafolio interactivo en Excel basado en datos OLTP de Microsoft AdventureWorks, con análisis de ventas, RFM descriptivo de clientes y escenarios de precios a volumen fijo. Incluye definiciones de KPI, modelado dimensional y validación reproducible.
+
+**Tecnologías:** Excel · Power Query · Power Pivot / Modelo de datos · DAX · Python
+
+### [UK Online Retail Sales Analysis](https://github.com/angel-wm/online-retail-sales-analysis)
+
+Reporte de dos páginas en Power BI y modelo semántico para ventas, desempeño de productos, cobertura de clientes y reversiones registradas de transacciones. Incluye medidas DAX documentadas, archivos de proyecto editables y verificaciones financieras reproducibles.
+
+**Tecnologías:** Power BI · Power Query · DAX · Modelado de datos
+
+## Herramientas de Desarrollo y Prácticas de Ingeniería
+
+- [**Codex Harness**](https://github.com/angel-wm/codex-harness) — Flujo reutilizable de desarrollo guiado por especificaciones con Python y Git, aprobaciones humanas, estado persistente, verificación y revisión independiente.
+- [**AI Repository Context**](https://github.com/angel-wm/ai-repository-context) — Convención abierta de Markdown y plantilla para mapear las fuentes documentales autorizadas de un repositorio y guiar la carga progresiva de contexto.
+- [**Repository Documentation Readability**](https://github.com/angel-wm/repository-documentation-readability) — Guía práctica y skill reutilizable para documentación técnica clara, navegable y adaptada a dispositivos móviles.
 
 ## Herramientas y competencias técnicas
 
-- **Analítica y BI:** Power BI, DAX, Power Query, Excel, dashboards analíticos, KPI.
-- **Datos y modelado:** Python, SQL, PostgreSQL, pandas, ETL/ELT, controles de calidad, modelado dimensional.
-- **Automatización y validación:** Excel VBA, Docker, Git, GitHub Actions, pytest, Ruff.
-- **Cloud:** AWS S3, Lambda, Athena, IAM, CloudWatch.
-
-## Proyecto en planificación
-
-[GridPulse — Analítica de Energía](https://github.com/angel-wm/gridpulse-energy-analytics) explora un futuro flujo de analytics engineering con BigQuery y dbt. **Es un repositorio de planificación, no un pipeline ni un dashboard implementados.**
+- **Ingeniería de datos:** Python, SQL, pandas, Scrapy, ETL/ELT, Parquet, CSV, controles de calidad, ingesta idempotente.
+- **Almacenes y modelado:** PostgreSQL, BigQuery, dbt Core, modelado dimensional, staging, marts analíticos.
+- **Cloud:** AWS S3, Lambda, Athena, IAM, CloudWatch; Google Cloud BigQuery Sandbox.
+- **Ingeniería y validación:** Git, GitHub Actions, Docker, pytest, Ruff, flujos reproducibles.
+- **Analítica y BI:** Power BI, Tableau, Excel, DAX, Power Query, VBA, dashboards, KPI.
 
 ## Educación y formación seleccionada
 
