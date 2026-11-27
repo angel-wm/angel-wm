@@ -1,66 +1,89 @@
 # Angel W. Miller
 
-**Data Analytics · Business Intelligence · Data Engineering**  
+**Data Engineering · Analytics Engineering · Business Intelligence**  
 Panama City, Panama · [Versión en español](README.es.md)
 
-I build data solutions that connect ingestion, validation, modeling, automation, and reporting. My completed projects span operational analytics, cloud data processing, and business intelligence with Python, SQL, PostgreSQL, AWS, Power BI, and Excel.
+I have a background in Systems and Computer Engineering and a focus on building reliable data solutions, from source acquisition and ingestion to validation, warehouse modeling, automation, and analytical reporting.
 
-## Featured projects
+My portfolio combines end-to-end data pipelines, cloud analytics, business intelligence, and reusable engineering tools. I prioritize reproducibility, explicit data-quality rules, documented decisions, and evidence of implementation.
 
-These projects have implemented deliverables. Their repositories provide the technical details and validation evidence.
+## Data Engineering & Analytics Engineering
 
-### ProcureFlow — Procurement & Inventory Management
+### [Urban Mobility Analytics Pipeline](https://github.com/angel-wm/urban-mobility-analytics)
 
-An **Excel 365 Desktop for Windows** system for inventory monitoring, replenishment decisions, supplier analysis, quality control, and management reporting.
+An end-to-end pipeline for NYC Yellow Taxi trip data, from Parquet ingestion to PostgreSQL modeling and Power BI reporting.
 
-- Built Power Query ingestion and auditable Excel business rules, including a **1,800-row Product × Site replenishment model**.
-- Implemented a VBA-orchestrated refresh workflow, operational replenishment report, and management dashboard.
-- Documented final acceptance with **32/32 criteria accepted** and **35 quality-control checks passing**.
+- Processed **3,475,226 January 2025 source records** using reproducible, idempotent ingestion and explicit data-quality rules.
+- Built SQL staging, analytical marts, a trip-level star schema, and measured query optimizations.
+- Added 33 unit tests, 9 PostgreSQL integration tests, GitHub Actions CI, and a three-page Power BI report.
 
-**Tools:** Excel · Power Query · Advanced Formulas · PivotTables · VBA  
-[Explore ProcureFlow and dashboard previews](https://github.com/angel-wm/ProcureFlow)
+**Stack:** Python · PostgreSQL · SQL · Docker · pytest · GitHub Actions · Power BI
 
-### Urban Mobility Analytics Pipeline
+### [GridPulse — Electricity Demand & Forecast Accuracy](https://github.com/angel-wm/gridpulse-energy-analytics)
 
-An end-to-end analytics pipeline using **NYC Yellow Taxi data**, from Parquet ingestion to PostgreSQL modeling and Power BI reporting.
+A cloud analytics engineering project using EIA-930 electricity data for the ERCO balancing authority in Texas (2023–2025).
 
-- Processed **3,475,226 January 2025 source trip records** through reproducible, idempotent ingestion with explicit data-quality rules.
-- Built SQL staging, analytical marts, a trip-level star schema, and query optimizations.
-- Added **33 unit tests, 9 PostgreSQL integration tests**, GitHub Actions CI, and a three-page Power BI report.
+- Prepared and validated **26,304 hourly records** for BigQuery Sandbox, with dbt staging, hourly fact models, and data-quality tests.
+- Documented a reproducible historical load, query benchmarks, and recovery procedures.
+- Delivered two Power BI report designs for demand patterns and day-ahead forecast accuracy, with offline CI checks.
 
-**Tools:** Python · PostgreSQL · SQL · Docker · pytest · GitHub Actions · Power BI  
-[Explore the Urban Mobility pipeline](https://github.com/angel-wm/urban-mobility-analytics)
+**Stack:** Python · SQL · Google BigQuery · dbt Core · GitHub Actions · Power BI
 
-### Security Log Lake & Traffic Insights
+### [Security Log Lake & Traffic Insights on AWS](https://github.com/angel-wm/security-log-lake-aws)
 
-A collaborative, **two-engineer** serverless AWS project analyzing **450,000 synthetic firewall, VPN, and VPC Flow events**.
+A collaborative, two-engineer serverless AWS pipeline processing **450,000 synthetic firewall, VPN, and VPC Flow events**.
 
-- Built S3-triggered AWS Lambda processing with source-specific schema validation and metadata enrichment.
-- Used Amazon Athena for **nine security-analytics queries** and Power BI for a three-page reporting layer.
+- Implemented S3-triggered Lambda normalization with source-specific schema validation and metadata enrichment.
+- Used Athena for nine security-analytics queries and Power BI for three reporting pages.
 
-**Tools:** Python · AWS S3 · Lambda · Athena · SQL · Power BI  
-[Explore the Security Log Lake project](https://github.com/angel-wm/security-log-lake-aws)
+**Stack:** Python · AWS S3 · Lambda · Athena · IAM · CloudWatch · SQL · Power BI
 
-### UK Online Retail Sales Analysis
+### [PricePulse — Grocery Price Intelligence](https://github.com/angel-wm/pricepulse-retail-intelligence)
 
-A two-page Power BI report and semantic model for retail sales, customer coverage, and transaction reversals.
+A data acquisition and historical price-analysis pipeline using official Croatian grocery price-list files.
 
-- Prepared transactional data in Power Query and created documented DAX measures.
-- Developed sales, product, and customer views with reproducible checks. Negative transactions represent **recorded reversals**, not necessarily physical returns.
+- Implemented bounded Scrapy acquisition, source-specific parsing, PostgreSQL historical ingestion, and quality and recovery controls.
+- Published a Tableau portfolio covering **165,322 listed prices** from three stores across two dates, with 13,700 searchable shared barcodes for the latest snapshot.
+- Public portfolio delivered; regular automatic collection and operational review remain open.
 
-**Tools:** Power BI · Power Query · DAX · Data Modeling  
-[Explore the Retail Sales Analysis report](https://github.com/angel-wm/online-retail-sales-analysis)
+**Stack:** Python · Scrapy · PostgreSQL · SQL · GitHub Actions · Tableau
+
+## Business Intelligence & Automation
+
+### [ProcureFlow — Procurement & Inventory Management](https://github.com/angel-wm/ProcureFlow)
+
+An Excel 365 system for inventory, replenishment, supplier performance, quality control, and management reporting.
+
+- Built Power Query ingestion, auditable business rules, a **1,800-row Product × Site replenishment model**, and a VBA-orchestrated refresh workflow.
+- Documented acceptance of 32/32 criteria and 35 passing quality-control checks.
+
+**Stack:** Excel · Power Query · VBA · Advanced Formulas · PivotTables
+
+### [AdventureWorks — Excel Business Intelligence](https://github.com/angel-wm/AdventureWorks-Excel-Business-Intelligence)
+
+An interactive Excel portfolio based on Microsoft AdventureWorks OLTP data, covering sales performance, descriptive customer RFM, and fixed-volume pricing scenarios. Includes documented KPI definitions, a dimensional data model, and reproducible validation.
+
+**Stack:** Excel · Power Query · Power Pivot / Data Model · DAX · Python
+
+### [UK Online Retail Sales Analysis](https://github.com/angel-wm/online-retail-sales-analysis)
+
+A two-page Power BI report and semantic model for sales, product performance, customer coverage, and recorded transaction reversals. Includes documented DAX measures, editable project files, and reproducible financial checks.
+
+**Stack:** Power BI · Power Query · DAX · Data Modeling
+
+## Developer Tools & Engineering Practices
+
+- [**Codex Harness**](https://github.com/angel-wm/codex-harness) — Reusable Python/Git specification-driven development workflow with human approval gates, persistent project state, verification, and independent review.
+- [**AI Repository Context**](https://github.com/angel-wm/ai-repository-context) — Open Markdown convention and template for mapping authoritative repository documentation and guiding progressive context loading.
+- [**Repository Documentation Readability**](https://github.com/angel-wm/repository-documentation-readability) — Practical guide and reusable agent skill for clear, navigable, mobile-friendly technical documentation.
 
 ## Technical toolkit
 
-- **Analytics & BI:** Power BI, DAX, Power Query, Excel, analytical dashboards, KPIs.
-- **Data & modeling:** Python, SQL, PostgreSQL, pandas, ETL/ELT, data-quality checks, dimensional modeling.
-- **Automation & validation:** Excel VBA, Docker, Git, GitHub Actions, pytest, Ruff.
-- **Cloud:** AWS S3, Lambda, Athena, IAM, CloudWatch.
-
-## Project in planning
-
-[GridPulse — Energy Analytics](https://github.com/angel-wm/gridpulse-energy-analytics) explores a future BigQuery and dbt analytics-engineering workflow. **It is a planning-stage repository, not an implemented pipeline or dashboard.**
+- **Data engineering:** Python, SQL, pandas, Scrapy, ETL/ELT, Parquet, CSV, data-quality checks, idempotent ingestion.
+- **Warehouses & modeling:** PostgreSQL, BigQuery, dbt Core, dimensional modeling, staging, analytical marts.
+- **Cloud:** AWS S3, Lambda, Athena, IAM, CloudWatch; Google Cloud BigQuery Sandbox.
+- **Engineering & validation:** Git, GitHub Actions, Docker, pytest, Ruff, reproducible workflows.
+- **Analytics & BI:** Power BI, Tableau, Excel, DAX, Power Query, VBA, dashboards, KPIs.
 
 ## Education & selected training
 
