@@ -3,6 +3,8 @@
 **Ingeniería de Datos · Analytics Engineering · Business Intelligence**  
 Ciudad de Panamá, Panamá · [Read in English](README.md)
 
+[![Proyectos del portafolio](https://img.shields.io/badge/Portafolio-Proyectos-0366D6?logo=github)](#ingeniería-de-datos-y-analytics-engineering)
+
 Cuento con formación en Ingeniería en Sistemas y Computación y me enfoco en desarrollar soluciones de datos confiables, desde la adquisición e ingesta de fuentes hasta la validación, el modelado en almacenes de datos, la automatización y los reportes analíticos.
 
 Mi portafolio combina pipelines de datos de extremo a extremo, analítica en la nube, business intelligence y herramientas de ingeniería reutilizables. Priorizo la reproducibilidad, las reglas explícitas de calidad de datos, las decisiones documentadas y la evidencia de implementación.

@@ -3,6 +3,8 @@
 **Data Engineering · Analytics Engineering · Business Intelligence**  
 Panama City, Panama · [Versión en español](README.es.md)
 
+[![Portfolio projects](https://img.shields.io/badge/Portfolio-Projects-0366D6?logo=github)](#data-engineering--analytics-engineering)
+
 I have a background in Systems and Computer Engineering and a focus on building reliable data solutions, from source acquisition and ingestion to validation, warehouse modeling, automation, and analytical reporting.
 
 My portfolio combines end-to-end data pipelines, cloud analytics, business intelligence, and reusable engineering tools. I prioritize reproducibility, explicit data-quality rules, documented decisions, and evidence of implementation.
