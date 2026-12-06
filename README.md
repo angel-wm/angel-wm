@@ -11,6 +11,15 @@ My portfolio combines end-to-end data pipelines, cloud analytics, business intel
 
 ## Data Engineering & Analytics Engineering
 
+### [EnterpriseFlow — ERP Integration & Business Data Platform](https://github.com/angel-wm/EnterpriseFlow-ERP-Integration-Business-Data-Platform)
+
+An end-to-end data platform that connects a synthetic distributor's operations in Odoo to a PostgreSQL warehouse, dbt models, and Power BI.
+
+- Reconciled **24 months of synthetic data** covering 2,700 purchase orders and 2,361 sales orders across six warehouses.
+- Delivered a five-page Power BI report and documented a clean-clone replay and extraction recovery checks.
+
+**Stack:** Odoo · Python · PostgreSQL · dbt Core · Docker · Power BI
+
 ### [Urban Mobility Analytics Pipeline](https://github.com/angel-wm/urban-mobility-analytics)
 
 An end-to-end pipeline for NYC Yellow Taxi trip data, from Parquet ingestion to PostgreSQL modeling and Power BI reporting.
@@ -27,9 +36,9 @@ A cloud analytics engineering project using EIA-930 electricity data for the ERC
 
 - Prepared and validated **26,304 hourly records** for BigQuery Sandbox, with dbt staging, hourly fact models, and data-quality tests.
 - Documented a reproducible historical load, query benchmarks, and recovery procedures.
-- Delivered two Power BI report designs for demand patterns and day-ahead forecast accuracy, with offline CI checks.
+- Delivered two Power BI report designs for demand and day-ahead forecast accuracy, plus a **three-page Looker Studio report** using the same verified export. GitHub Actions runs offline checks.
 
-**Stack:** Python · SQL · Google BigQuery · dbt Core · GitHub Actions · Power BI
+**Stack:** Python · SQL · Google BigQuery · dbt Core · GitHub Actions · Power BI · Looker Studio
 
 ### [Security Log Lake & Traffic Insights on AWS](https://github.com/angel-wm/security-log-lake-aws)
 

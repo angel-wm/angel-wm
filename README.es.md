@@ -11,6 +11,15 @@ Mi portafolio combina pipelines de datos de extremo a extremo, analítica en la 
 
 ## Ingeniería de Datos y Analytics Engineering
 
+### [EnterpriseFlow — Integración ERP y plataforma de datos empresariales](https://github.com/angel-wm/EnterpriseFlow-ERP-Integration-Business-Data-Platform)
+
+Plataforma de datos que conecta las operaciones de una distribuidora ficticia en Odoo con un almacén en PostgreSQL, modelos de dbt y Power BI.
+
+- Concilié **24 meses de datos sintéticos** con 2.700 pedidos de compra y 2.361 pedidos de venta en seis almacenes.
+- Entregué un informe de cinco páginas en Power BI y documenté la reproducción desde un clon limpio y las pruebas de recuperación de la extracción.
+
+**Tecnologías:** Odoo · Python · PostgreSQL · dbt Core · Docker · Power BI
+
 ### [Urban Mobility Analytics Pipeline](https://github.com/angel-wm/urban-mobility-analytics)
 
 Pipeline integral de datos de taxis de Nueva York, desde la ingesta de archivos Parquet hasta el modelado en PostgreSQL y los reportes en Power BI.
@@ -27,9 +36,9 @@ Proyecto de analytics engineering en la nube con datos eléctricos EIA-930 de la
 
 - Preparé y validé **26.304 registros horarios** para BigQuery Sandbox, con staging, modelos de hechos horarios y pruebas de calidad en dbt.
 - Documenté una carga histórica reproducible, mediciones de rendimiento de consultas y procedimientos de recuperación.
-- Entregué dos diseños de reportes en Power BI para analizar patrones de demanda y precisión de pronósticos del día siguiente, con verificaciones de CI sin conexión a la nube.
+- Entregué dos diseños en Power BI para analizar la demanda y la precisión de los pronósticos del día siguiente, además de un **informe de tres páginas en Looker Studio** con la misma exportación verificada. GitHub Actions ejecuta comprobaciones sin conexión a la nube.
 
-**Tecnologías:** Python · SQL · Google BigQuery · dbt Core · GitHub Actions · Power BI
+**Tecnologías:** Python · SQL · Google BigQuery · dbt Core · GitHub Actions · Power BI · Looker Studio
 
 ### [Security Log Lake & Traffic Insights on AWS](https://github.com/angel-wm/security-log-lake-aws)
 
