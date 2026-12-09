@@ -55,7 +55,7 @@ A data acquisition and historical price-analysis pipeline using official Croatia
 
 - Implemented bounded Scrapy acquisition, source-specific parsing, PostgreSQL historical ingestion, and quality and recovery controls.
 - Published a Tableau portfolio covering **165,322 listed prices** from three stores across two dates, with 13,700 searchable shared barcodes for the latest snapshot.
-- Public portfolio delivered; regular automatic collection and operational review remain open.
+- Closed the reliability phase after confirming that the Windows task ran automatically when the PC was turned on after the scheduled time. [Validation record](https://github.com/angel-wm/pricepulse-retail-intelligence/blob/main/VALIDATION.md#phase-3-closeout-and-owner-confirmation)
 
 **Stack:** Python · Scrapy · PostgreSQL · SQL · GitHub Actions · Tableau
 
@@ -72,13 +72,13 @@ An Excel 365 system for inventory, replenishment, supplier performance, quality 
 
 ### [AdventureWorks — Excel Business Intelligence](https://github.com/angel-wm/AdventureWorks-Excel-Business-Intelligence)
 
-An interactive Excel portfolio based on Microsoft AdventureWorks OLTP data, covering sales performance, descriptive customer RFM, and fixed-volume pricing scenarios. Includes documented KPI definitions, a dimensional data model, and reproducible validation.
+An interactive Excel portfolio based on Microsoft AdventureWorks OLTP data, covering sales performance, descriptive customer RFM, and fixed-volume pricing scenarios. Includes documented KPI definitions, a dimensional data model, and reproducible validation. The workbook was accepted and published. [Workbook handoff](https://github.com/angel-wm/AdventureWorks-Excel-Business-Intelligence/blob/main/docs/HANDOFF.md)
 
 **Stack:** Excel · Power Query · Power Pivot / Data Model · DAX · Python
 
 ### [UK Online Retail Sales Analysis](https://github.com/angel-wm/online-retail-sales-analysis)
 
-A two-page Power BI report and semantic model for sales, product performance, customer coverage, and recorded transaction reversals. Includes documented DAX measures, editable project files, and reproducible financial checks.
+A two-page Power BI report and semantic model for sales, product performance, customer coverage, and recorded transaction reversals. Includes documented DAX measures, an editable PBIP, a downloadable PBIX, and reproducible financial checks. [Power BI Desktop acceptance](https://github.com/angel-wm/online-retail-sales-analysis/blob/main/docs/VALIDATION.md#desktop-acceptance)
 
 **Stack:** Power BI · Power Query · DAX · Data Modeling
 

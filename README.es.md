@@ -55,7 +55,7 @@ Pipeline de adquisición y análisis histórico de precios a partir de archivos 
 
 - Implementé adquisición acotada con Scrapy, procesamiento específico por fuente, ingesta histórica en PostgreSQL y controles de calidad y recuperación.
 - Publiqué un portafolio en Tableau con **165.322 precios listados** de tres tiendas en dos fechas y 13.700 códigos de barras compartidos consultables en la fecha más reciente.
-- Portafolio público entregado; la verificación de la recolección automática regular y la revisión operativa siguen abiertas.
+- Cerré la fase de fiabilidad tras confirmar que la tarea de Windows se ejecutó automáticamente al encender el equipo después de la hora prevista. [Registro de validación](https://github.com/angel-wm/pricepulse-retail-intelligence/blob/main/docs/es/VALIDATION.md#cierre-de-la-fase-3)
 
 **Tecnologías:** Python · Scrapy · PostgreSQL · SQL · GitHub Actions · Tableau
 
@@ -72,13 +72,13 @@ Sistema en Excel 365 para inventario, reabastecimiento, desempeño de proveedore
 
 ### [AdventureWorks — Excel Business Intelligence](https://github.com/angel-wm/AdventureWorks-Excel-Business-Intelligence)
 
-Portafolio interactivo en Excel basado en datos OLTP de Microsoft AdventureWorks, con análisis de ventas, RFM descriptivo de clientes y escenarios de precios a volumen fijo. Incluye definiciones de KPI, modelado dimensional y validación reproducible.
+Portafolio interactivo en Excel basado en datos OLTP de Microsoft AdventureWorks, con análisis de ventas, RFM descriptivo de clientes y escenarios de precios a volumen fijo. Incluye definiciones de KPI, modelado dimensional y validación reproducible. El libro fue aceptado y publicado. [Entrega del libro](https://github.com/angel-wm/AdventureWorks-Excel-Business-Intelligence/blob/main/docs/es/HANDOFF.md)
 
 **Tecnologías:** Excel · Power Query · Power Pivot / Modelo de datos · DAX · Python
 
 ### [UK Online Retail Sales Analysis](https://github.com/angel-wm/online-retail-sales-analysis)
 
-Reporte de dos páginas en Power BI y modelo semántico para ventas, desempeño de productos, cobertura de clientes y reversiones registradas de transacciones. Incluye medidas DAX documentadas, archivos de proyecto editables y verificaciones financieras reproducibles.
+Reporte de dos páginas en Power BI y modelo semántico para ventas, desempeño de productos, cobertura de clientes y reversiones registradas de transacciones. Incluye medidas DAX documentadas, un PBIP editable, un PBIX descargable y verificaciones financieras reproducibles. [Aceptación en Power BI Desktop](https://github.com/angel-wm/online-retail-sales-analysis/blob/main/docs/VALIDATION.es.md#aceptación-en-power-bi-desktop)
 
 **Tecnologías:** Power BI · Power Query · DAX · Modelado de datos
 
